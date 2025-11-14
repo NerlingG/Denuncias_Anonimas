@@ -1,0 +1,88 @@
+<!-- /anonimato.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Como protegemos seu anonimato</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    .grid{display:grid; gap:16px; grid-template-columns: 1fr 1fr;}
+    @media (max-width: 760px){ .grid{grid-template-columns:1fr;} }
+
+    details{border:1px solid var(--border); border-radius:12px; padding:12px 14px; background:#fff}
+    details+details{margin-top:10px}
+    summary{cursor:pointer; font-weight:600}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Como protegemos seu anonimato</h1>
+  <p><small>Entenda o que é coletado, o que não é, e como você pode enviar com segurança.</small></p>
+</header>
+
+<main>
+  <div class="grid">
+    <section class="card">
+      <h2 style="margin-bottom:8px;">O que coletamos</h2>
+      <ul style="margin-left:18px; line-height:1.8;">
+        <li>Conteúdo do relato (título e texto).</li>
+        <li>Categoria escolhida (quando houver).</li>
+        <li>Anexo, se enviado (imagem, PDF ou TXT).</li>
+        <li>Data e código de protocolo gerado para acompanhamento.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 style="margin-bottom:8px;">O que não coletamos</h2>
+      <ul style="margin-left:18px; line-height:1.8;">
+        <li>Nome, CPF, RG ou qualquer identificação pessoal, a menos que você <em>voluntariamente</em> informe.</li>
+        <li>Localização precisa ou IP (no modo mock/local; em produção, logs seguem política da instituição).</li>
+        <li>E-mail — só é usado se você marcar “Quero retorno por e-mail”.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2 style="margin-bottom:8px;">Boas práticas ao relatar</h2>
+      <ol style="margin-left:18px; line-height:1.8;">
+        <li>Evite nomes completos, use iniciais ou cargos se possível.</li>
+        <li>Remova dados pessoais de prints e PDFs antes de anexar.</li>
+        <li>Descreva fatos (o que, quando, onde), sem expor sua identidade.</li>
+        <li>Se quiser retorno, use um e-mail que não revele seu nome completo.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2 style="margin-bottom:8px;">Perguntas frequentes</h2>
+
+      <details>
+        <summary>Meu envio é realmente anônimo?</summary>
+        <p>Sim. Por padrão não pedimos nenhum dado pessoal. Só haverá e-mail se você optar por receber retorno.</p>
+      </details>
+
+      <details>
+        <summary>Quem pode ver meu relato?</summary>
+        <p>Apenas a equipe autorizada na área do administrador. Todas as ações ficam registradas em log de auditoria.</p>
+      </details>
+
+      <details>
+        <summary>Como acompanhar o andamento?</summary>
+        <p>Guarde o código de protocolo exibido após o envio. Ele serve como comprovante do seu relato.</p>
+      </details>
+
+      <details>
+        <summary>E os anexos? Têm metadados?</summary>
+        <p>Nós não exibimos metadados ao time, mas remova informações sensíveis do arquivo antes de enviar.</p>
+      </details>
+    </section>
+  </div>
+
+  <div style="margin-top:16px;">
+    <a href="index.php" class="btn-secondary">Voltar</a>
+  </div>
+</main>
+
+</body>
+</html>
